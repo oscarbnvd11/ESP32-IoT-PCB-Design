@@ -1,0 +1,9 @@
+Removed Pin From Net: NetName=GND Pin=C7-2
+Removed Member From Class: ClassName=U_Sensor_Block_1 Member=C7
+Change Component Description : Designator=S1 Old Description=Pushbutton Switch,PS1024 Series,SPST-NO,OFF-(ON),Round Red Cap,3A,125VAC,Solder New Description=Pushbutton Switch,PS1024 Series,SPST-NO,OFF-(ON),Round Red Cap,3A,125VAC,Solder | E-Switch PS1024ALRED
+Added Pin To Net: NetName=3V3 Pin=C6-1
+Added Pin To Net: NetName=3V3 Pin=U1-6
+Added Pin To Net: NetName=3V3 Pin=U1-8
+Added Room: Name=U_Micro_Block
+Added Room: Name=U_Power_Block
+Added Room: Name=U_Sensor_Block2

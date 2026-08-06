@@ -1,0 +1,6 @@
+Record=TopLevelDocument|FileName=Top.SchDoc|SheetNumber=2
+Record=SheetSymbol|SourceDocument=Top.SchDoc|Designator=U_Micro_Block|SchDesignator=U_Micro_Block|FileName=Micro_Block.SchDoc|SheetNumber=4|SymbolType=Normal|RawFileName=Micro_Block.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=Top.SchDoc|Designator=U_Power_Block|SchDesignator=U_Power_Block|FileName=Power_Block.SchDoc|SheetNumber=3|SymbolType=Normal|RawFileName=Power_Block.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=Top.SchDoc|Designator=U_Sensor_Block2|SchDesignator=U_Sensor_Block2|FileName=Sensor_Block2.SchDoc|SheetNumber=6|SymbolType=Normal|RawFileName=Sensor_Block2.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=Top.SchDoc|Designator=U_Sensor_Block_1|SchDesignator=U_Sensor_Block_1|FileName=Sensor_Block1.SchDoc|SheetNumber=5|SymbolType=Normal|RawFileName=Sensor_Block1.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=NoMainPathDocument|SourceDocument=Top.SchDoc|FileName=Portada.SchDoc|SheetNumber=1

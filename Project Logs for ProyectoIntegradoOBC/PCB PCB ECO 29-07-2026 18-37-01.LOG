@@ -1,0 +1,26 @@
+Removed Pin From Net: NetName=GND Pin=P1-1
+Removed Pin From Net: NetName=NetD1_2 Pin=P1-2
+Change Component Footprint: Designator=C1 Old Footprint=CAPC0603X33X15LL03T05 New Footprint=CAPC0603X33X15LL03T05
+Change Component Footprint: Designator=C2 Old Footprint=CAPC0603X33X15LL03T05 New Footprint=CAPC0603X33X15LL03T05
+Change Component Footprint: Designator=C5 Old Footprint=CAPC0603X33X15LL03T05 New Footprint=CAPC0603X33X15LL03T05
+Change Component Footprint: Designator=J1 Old Footprint=FP-124018802112A-MFG New Footprint=FP-124018802112A-MFG
+Change Component Footprint: Designator=R2 Old Footprint=FP-AC0603-IPC_A New Footprint=FP-AC0603-IPC_A
+Change Component Footprint: Designator=C3 Old Footprint=FP-CL10-IPC_A New Footprint=FP-CL10-IPC_A
+Change Component Footprint: Designator=C9 Old Footprint=FP-GRM21B-0_15-IPC_A New Footprint=FP-GRM21B-0_15-IPC_A
+Change Component Footprint: Designator=C6 Old Footprint=FP-GRM155-0_05-IPC_A New Footprint=FP-GRM155-0_05-IPC_A
+Change Component Footprint: Designator=C7 Old Footprint=FP-GRM155-0_05-IPC_A New Footprint=FP-GRM155-0_05-IPC_A
+Change Component Footprint: Designator=C8 Old Footprint=FP-GRM155-0_05-IPC_A New Footprint=FP-GRM155-0_05-IPC_A
+Change Component Footprint: Designator=C10 Old Footprint=FP-GRM155-0_05-IPC_A New Footprint=FP-GRM155-0_05-IPC_A
+Change Component Footprint: Designator=C11 Old Footprint=FP-GRM155-0_05-IPC_A New Footprint=FP-GRM155-0_05-IPC_A
+Change Component Footprint: Designator=C4 Old Footprint=FP-GRM188-0_2-IPC_A New Footprint=FP-GRM188-0_2-IPC_A
+Change Component Footprint: Designator=C12 Old Footprint=FP-GRM188-0_2-IPC_A New Footprint=FP-GRM188-0_2-IPC_A
+Change Component Footprint: Designator=R1 Old Footprint=FP-MCR18-IPC_A New Footprint=FP-MCR18-IPC_A
+Change Component Footprint: Designator=R4 Old Footprint=FP-RMCF0603-IPC_A New Footprint=FP-RMCF0603-IPC_A
+Change Component Footprint: Designator=R5 Old Footprint=FP-RMCF0603-IPC_A New Footprint=FP-RMCF0603-IPC_A
+Change Component Footprint: Designator=R6 Old Footprint=FP-RMCF0603-IPC_A New Footprint=FP-RMCF0603-IPC_A
+Change Component Footprint: Designator=R3 Old Footprint=FP-RN73R1E-IPC_A New Footprint=FP-RN73R1E-IPC_A
+Change Component Footprint: Designator=P1 Old Footprint=JST-S2B-PH-K-S_V New Footprint=JST-S2B-PH-K-S_V
+Change Component Footprint: Designator=D1 Old Footprint=ONSC-SOD-323-2-477-02_V New Footprint=ONSC-SOD-323-2-477-02_V
+Change Component Footprint: Designator=D2 Old Footprint=ONSC-SOD-323-2-477-02_V New Footprint=ONSC-SOD-323-2-477-02_V
+Added Pin To Net: NetName=NetD1_2 Pin=P1-1
+Added Pin To Net: NetName=GND Pin=P1-2

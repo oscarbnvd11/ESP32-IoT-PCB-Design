@@ -1,0 +1,37 @@
+Progreso en el Proyecto integrado
+
+---------- 29/07/2026 ----------
+
+Se ha añadido el logo de la universidad de granada, un QR que lleva a LinkedIn, mi nombre y mi carrera. Se ha realizado un video y se han generado los OutJobs.
+
+---------- 28/07/2026 ----------
+
+Se han colocado y rutado los demás componentes, se han puesto los planos de masa y se ha realizado el DRC, se han corregido las cosas que estaban mal según el DRC y se han editado algunas de las reglas, siempre mirando lo indicado por JLCPCB como mínimo. Entre ellas se ha seleccionado una amplitud de pista mínima de 10 mils, un tamaño de los agujeros de 6 mils y la distancia mínima entre el silkscreen y los componentes. Además se han puesto los agujeros para el atornillado en la net de GND, para que todo esté mejor conectado y el shield sea también la tierra.
+
+---------- 26/07/2026 ----------
+
+Se ha creado la PCB, se han añadido las reglas recomendadas por JLCPCB, con el cambio de la anchura de la pista, que en el guión se pide que sean de 15mm, se han colocado fiduciarios y huecos para tornillos. Se han colocado y rutado los componentes del bloque de potencia y del micro. Se ha observado que el footprint del botón seleccionado es bastante grande, pero como el tamaño requerido para el proyecto es bastante se va a dejar este botón.
+
+---------- 25/07/2026 ----------
+
+Después de la revisión por parte de los profesores se han cambiado algunos de los footprints y se ha añadido el valor de los componentes al esquemático, se ha decidido también añadir todos los componentes a la misma librería, tanto de esquemático como de PCB, para no tener que buscar los componentes y tenerlo todo integrado, antes se tenía una para cada bloque. Se ha separado el bloque de sensores en dos esquemáticos diferentes para poder introducir más información de los mismos, además se ha validado el proyecto y se ha realizado la depuración de errores
+
+---------- 24/07/2026 ----------
+
+Se ha decidido cambiar el modelo del microcontrolador, del XIAO ESP32C6, proporcionado en el guión, al ESP32-C6-MINI-1, debido a que este modelo es más pequeño, incluye la antena y tiene lo requerido inicialmente por el guión, se ha cambiado completamente el esquemático del bloque del microcontrolador para adaptarlo a este nuevo modelo, y se ha añadido un conector USB tipo C para poder programar el micro, y para alimentar la placa, se ha adaptado esta parte en el Top.
+
+---------- 23/07/2026 ----------
+
+Se ha visto que algunos de los modelos que se han cogido de SnapEDA no se han descargado con el modelo 3D, por lo que se ha corregido esto, además se han cambiado los sensores que están obsoletos, y algunos en los que el stock era muy limitado, estos son los cambios:
+· SGP41 ----> SGP40-D-R4 (Mismo encapsulado, mismo voltaje, pero diseño más actual)
+· IAQ-Core ---> CCS811B-O-DR (Misma alimentación, sensor por excelencia en calidad del aire)
+· ZMOD4410 -> BME680 (ZMOD tiene problemas de suministro, poco stock)
+Todos los sensores miden lo mismo que los iniciales, por I2C y a una tensión de 3.3V, cosa que el ENS160 no, y hubiera que haber añadido otro regulador para este sensor.
+
+---------- 22/07/2026 ----------
+
+Se ha terminado un primer diseño de los esquemáticos, copiando el diseño del microcontrolador de un proyecto que incluía el diseño en SnapEDA, además se han puesto todos los sensores, aunque algunos están obsoletos, posteriormente se cambiarán. Se ha diseñado un bloque de potencia con un regulador para adaptar el voltaje a la placa, y por ultimo se ha hecho un diagrama TOP.
+
+---------- 21/07/2026 ----------
+
+Se han empezado a construir los esquemáticos, habrá errores por lo que se volverán a revisar, este es solo un boceto inicial.
